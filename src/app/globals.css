@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --void-navy: #0d1117;
+  --radiant-cyan: #00f5ff;
+  --ghost-lavender: #a594fd;
+  --pure-frost: #ffffff;
+  --slate-mist: #8b949e;
+  --steel-blue: #58a6ff;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: var(--void-navy);
+  color: var(--pure-frost);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--void-navy);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), serif;
+  font-weight: 700;
+}
+
+code, pre {
+  font-family: var(--font-jetbrains), monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--void-navy);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ghost-lavender);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--radiant-cyan);
+}
+
+/* Selection styles */
+::selection {
+  background: var(--radiant-cyan);
+  color: var(--void-navy);
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid var(--radiant-cyan);
+  outline-offset: 2px;
+}
+
+/* Smooth transitions */
+a,
+button {
+  transition: all 0.3s ease;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(165, 148, 253, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(165, 148, 253, 0.2);
+}
+
+/* Glow effect */
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 245, 255, 0.5);
+}
+
+/* Grid background */
+.grid-bg {
+  background-image: 
+    linear-gradient(rgba(0, 245, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 245, 255, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.grid-background {
+  background-image: 
+    linear-gradient(rgba(0, 245, 255, 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 245, 255, 0.15) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
